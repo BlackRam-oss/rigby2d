@@ -9,15 +9,13 @@
       "login": "bakx",
       "name": "Gideon Bakx",
       "url": "https://github.com/bakx",
-      "avatar": "https://avatars.githubusercontent.com/u/2654446?u=e1ea4026c04f84a1f3c533b2607df7b97af68dd8&v=4&s=96",
-      "tier": 5
+      "avatar": "https://avatars.githubusercontent.com/u/2654446?u=e1ea4026c04f84a1f3c533b2607df7b97af68dd8&v=4&s=96"
     },
     {
       "login": "ph-developer",
       "name": "Raphael C. Ramos",
       "url": "https://github.com/ph-developer",
-      "avatar": "https://avatars.githubusercontent.com/u/13314770?u=b737fa2c20d897b899ddfa4971a5f8e650c01305&v=4&s=96",
-      "tier": 3
+      "avatar": "https://avatars.githubusercontent.com/u/13314770?u=b737fa2c20d897b899ddfa4971a5f8e650c01305&v=4&s=96"
     }
   ],
   "founding": [
@@ -32,7 +30,7 @@
       "name": "jaisurya-dev-art",
       "url": "https://github.com/jaisurya-dev-art",
       "avatar": "https://avatars.githubusercontent.com/u/72857308?v=4&s=96",
-      "commits": 561
+      "commits": 585
     },
     {
       "login": "maruccimauro",
@@ -46,7 +44,21 @@
       "name": "BlackRam-oss",
       "url": "https://github.com/BlackRam-oss",
       "avatar": "https://avatars.githubusercontent.com/u/67595890?v=4&s=96",
-      "commits": 6
+      "commits": 7
+    },
+    {
+      "login": "Predator75",
+      "name": "Predator75",
+      "url": "https://github.com/Predator75",
+      "avatar": "https://avatars.githubusercontent.com/u/1283811?v=4&s=96",
+      "commits": 5
+    },
+    {
+      "login": "kola24511",
+      "name": "kola24511",
+      "url": "https://github.com/kola24511",
+      "avatar": "https://avatars.githubusercontent.com/u/93667647?v=4&s=96",
+      "commits": 4
     },
     {
       "login": "greeenos",
@@ -54,20 +66,6 @@
       "url": "https://github.com/greeenos",
       "avatar": "https://avatars.githubusercontent.com/u/154829842?v=4&s=96",
       "commits": 2
-    },
-    {
-      "login": "Predator75",
-      "name": "Predator75",
-      "url": "https://github.com/Predator75",
-      "avatar": "https://avatars.githubusercontent.com/u/1283811?v=4&s=96",
-      "commits": 1
-    },
-    {
-      "login": "kola24511",
-      "name": "kola24511",
-      "url": "https://github.com/kola24511",
-      "avatar": "https://avatars.githubusercontent.com/u/93667647?v=4&s=96",
-      "commits": 1
     },
     {
       "login": "hidamari",
